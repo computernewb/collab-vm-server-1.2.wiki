@@ -1,5 +1,5 @@
 Since a lot of people have had trouble compiling Collab VM Server or do not have access to a Linux machine/virtual machine, I have created this build environment virtual machine specifically designed to build the collab-vm-server. The VM runs Ubuntu 14.04, 64-bit. At this time a 32-bit build environment isn't available, although it probably will be soon. 
 
-This build environment currently only works in VirtualBox, but VMWare and QEMU images will be added soon. If you NEED to use VMWare/QEMU, the image does convert nicely to the respected formats.
+This build environment currently only works in VirtualBox, but VMWare and QEMU images will be added soon. If you NEED to use VMWare/QEMU, the image might convert nicely although I haven't tested it.
 
 Download: https://1drv.ms/u/s!AjmXCb8G1gl0bcyaV6OJS-jhrhU
