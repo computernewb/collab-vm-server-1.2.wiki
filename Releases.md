@@ -1,4 +1,4 @@
-This page contains official binary releases for the collab-vm-server.
+This page contains all official binary releases for the collab-vm-server including unstable builds.
 
 Do note that the collab-vm-server binary is universal. Theoretically, the collab-vm-server binary will run on any Linux distribution, so long as you have the required library files. For instance, the standard server should run on non-Debian distributions like Slackware or even something like Gentoo. However, official releases for distributions are tested and are verified working.
 
