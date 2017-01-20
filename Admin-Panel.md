@@ -79,10 +79,14 @@ If this option is enabled, the virtual machine will automatically start when the
 
 This option will determine the URL your VM will use. For example, if you made the URL Name collabvm1234, then users could access your VM directly by going to http://computernewb.com/collab-vm/view/collabvm1234
 
+This cannot be blank by default.
+
 #### Display Name 
 **Default value**: (none)
 
 This option will determine the display name that users will see on the VM list homepage. For example, if you made the Display Name "MS-DOS 6.22", when users go to http://computernewb.com/collab-vm/, they will see a VM titled "MS-DOS 6.22".
+
+Names are optional, but you probably should have them anyway.
 
 #### VNC Address: 
 **Default value**: (address) 127.0.0.1 (port) 5900
