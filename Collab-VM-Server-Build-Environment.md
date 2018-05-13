@@ -2,4 +2,6 @@ Since a lot of people have had trouble compiling Collab VM Server or do not have
 
 This build environment currently only works in VirtualBox, but VMWare and QEMU images will be added soon. If you NEED to use VMWare/QEMU, the image might convert nicely although I haven't tested it.
 
+Both the username and password is "dartz", with no quotes or capitals.
+
 Download: https://1drv.ms/u/s!AjmXCb8G1gl0bcyaV6OJS-jhrhU
