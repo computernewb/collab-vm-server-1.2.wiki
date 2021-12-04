@@ -1,3 +1,5 @@
+**TODO: Enable discussions, I'll move this there when done**
+
 First and foremost: Respect [SemVer](https://semver.org/).
 
 The `master` branch is unstable and contains development for the latest release version.
