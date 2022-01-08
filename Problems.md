@@ -1,3 +1,5 @@
+**NOTE**: This information is old, and has not been necessary for multiple years. This information is strictly here for historical purposes. 
+
 This page will attempt to document the common problems people face when trying to start Collab VM Server. 
 
 ## On Ubuntu 16.04/Debian 7/etc, when I attempt to start the server, I get a message that libvncclient.0 could not be found. 
